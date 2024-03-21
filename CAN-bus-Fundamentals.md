@@ -3,7 +3,7 @@ The modules communicate using a CAN bus, similar to how the computers in most au
 The CAN bus on the Bird 3 operates at 500kbps and at 2.5v.
 
 ## Messages to Receive ##
-These messages provide important information about the scooter's components. You only need to receive one of them to operate the scooter.
+These messages provide important information about the scooter's components. `0x60C` is the only one essential to operating the scooter.
 
 | Message ID        | Interval | Data Length | Source | Description                            |
 |-------------------|----------|-------------|--------|----------------------------------------|
