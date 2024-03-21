@@ -18,3 +18,5 @@ The Bird 3 scooter uses a nominally 36 volt battery in the 10S6P configuration. 
  - ESC - Brushless DC Motor Controller aka Electronic Speed Control
    - Controls the motor and the rear light
    - Located behind the battery
+
+The modules communicate using a CAN bus at 500kbps. The operation of this is documented in this wiki.
