@@ -11,7 +11,7 @@ These messages provide important information about the scooter's components. `0x
 | `0x152`           | 20 ms    | 7 bytes     | ESC    | Motor Speed                            |
 | `0x701` - `0x70A` | 1000 ms  | 3 bytes     | BMS    | Cell Voltage in millivolts             |
 
-## Operational Messages ##
+## Messages to Send ##
 Unlocking the BMS, operating the motor, and enabling the rear light takes only four messages.
 
 | Message ID | Interval | Data Length | Description                  |
